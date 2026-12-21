@@ -49,24 +49,59 @@ void print_os_abi(unsigned char os)
 	printf("  %-35s", "OS/ABI:");
 	switch (os)
 	{
-	case 0: printf("UNIX - System V\n"); break;
-	case 1: printf("UNIX - HP-UX\n"); break;
-	case 2: printf("UNIX - NetBSD\n"); break;
-	case 3: printf("UNIX - GNU\n"); break;
-	case 6: printf("UNIX - Solaris\n"); break;
-	case 7: printf("UNIX - AIX\n"); break;
-	case 8: printf("UNIX - IRIX\n"); break;
-	case 9: printf("UNIX - FreeBSD\n"); break;
-	case 10: printf("UNIX - Tru64\n"); break;
-	case 11: printf("Novell - Modesto\n"); break;
-	case 12: printf("UNIX - OpenBSD\n"); break;
-	case 13: printf("VMS - OpenVMS\n"); break;
-	case 14: printf("HP - Non-Stop Kernel\n"); break;
-	case 15: printf("AROS\n"); break;
-	case 16: printf("FenixOS\n"); break;
-	case 97: printf("ARM\n"); break;
-	case 255: printf("Standalone App\n"); break;
-	default: printf("<unknown: %x>\n", os);
+	case 0:
+		printf("UNIX - System V\n");
+		break;
+	case 1:
+		printf("UNIX - HP-UX\n");
+		break;
+	case 2:
+		printf("UNIX - NetBSD\n");
+		break;
+	case 3:
+		printf("UNIX - GNU\n");
+		break;
+	case 6:
+		printf("UNIX - Solaris\n");
+		break;
+	case 7:
+		printf("UNIX - AIX\n");
+		break;
+	case 8:
+		printf("UNIX - IRIX\n");
+		break;
+	case 9:
+		printf("UNIX - FreeBSD\n");
+		break;
+	case 10:
+		printf("UNIX - Tru64\n");
+		break;
+	case 11:
+		printf("Novell - Modesto\n");
+		break;
+	case 12:
+		printf("UNIX - OpenBSD\n");
+		break;
+	case 13:
+		printf("VMS - OpenVMS\n");
+		break;
+	case 14:
+		printf("HP - Non-Stop Kernel\n");
+		break;
+	case 15:
+		printf("AROS\n");
+		break;
+	case 16:
+		printf("FenixOS\n");
+		break;
+	case 97:
+		printf("ARM\n");
+		break;
+	case 255:
+		printf("Standalone App\n");
+		break;
+	default:
+		printf("<unknown: %x>\n", os);
 	}
 }
 
@@ -79,12 +114,23 @@ void print_type(unsigned long t)
 	printf("  %-35s", "Type:");
 	switch (t)
 	{
-	case 0: printf("NONE (None)\n"); break;
-	case 1: printf("REL (Relocatable file)\n"); break;
-	case 2: printf("EXEC (Executable file)\n"); break;
-	case 3: printf("DYN (Shared object file)\n"); break;
-	case 4: printf("CORE (Core file)\n"); break;
-	default: printf("<unknown>: %lx\n", t);
+	case 0:
+		printf("NONE (None)\n");
+		break;
+	case 1:
+		printf("REL (Relocatable file)\n");
+		break;
+	case 2:
+		printf("EXEC (Executable file)\n");
+		break;
+	case 3:
+		printf("DYN (Shared object file)\n");
+		break;
+	case 4:
+		printf("CORE (Core file)\n");
+		break;
+	default:
+		printf("<unknown>: %lx\n", t);
 	}
 }
 
