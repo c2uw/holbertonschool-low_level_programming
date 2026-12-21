@@ -117,8 +117,6 @@ void print_ident(unsigned char *b)
 	printf("%d", b[6]);
 	if (b[6] == EV_CURRENT)
 		printf(" (current)");
-	else if (b[6] != EV_NONE)
-		printf(" <unknown: %x>", b[6]);
 	printf("\n");
 }
 
