@@ -6,7 +6,7 @@
  *
  * Return: the length of the string
  */
-static int str_len(char *s)
+int str_len(char *s)
 {
 	if (*s == '\0')
 		return (0);
@@ -21,7 +21,7 @@ static int str_len(char *s)
  *
  * Return: 1 if it is a palindrome, 0 if not
  */
-static int check(char *s, int start, int end)
+int check(char *s, int start, int end)
 {
 	if (start >= end)
 		return (1);
