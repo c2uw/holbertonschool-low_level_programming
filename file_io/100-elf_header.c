@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
+#include <elf.h>
 #include <fcntl.h>
 #include <unistd.h>
 
@@ -113,10 +114,12 @@ void print_ident(unsigned char *b)
 	else
 		printf("<unknown: %x>\n", b[5]);
 	printf("  %-35s", "Version:");
-	if (b[6] == 1)
-		printf("1 (current)\n");
-	else
-		printf("%d\n", b[6]);
+	printf("%d", b[6]);
+	if (b[6] == EV_CURRENT)
+		printf(" (current)");
+	else if (b[6] != EV_NONE)
+		printf(" <unknown: %x>", b[6]);
+	printf("\n");
 }
 
 /**
